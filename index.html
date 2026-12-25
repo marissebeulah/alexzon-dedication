@@ -421,6 +421,11 @@
     background:#fff;color:var(--sky-deep);display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(62,130,176,.7);
     opacity:0;transform:scale(.6);transition:opacity .6s,transform .6s var(--ease)}
   #music.show{opacity:1;transform:none}
+  /* shown if a phone blocks the song from starting by itself */
+  #musicHint{position:fixed;right:1.2rem;bottom:calc(5.2rem + env(safe-area-inset-bottom));z-index:61;max-width:220px;padding:.55rem .95rem;border-radius:14px;
+    background:#fff;color:var(--cocoa);font-size:.85rem;font-weight:600;line-height:1.35;box-shadow:0 12px 28px -12px rgba(62,130,176,.7),0 0 0 1px rgba(201,165,130,.3);
+    opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s var(--ease);pointer-events:none}
+  #musicHint.show{opacity:1;transform:none}
   #music svg{width:24px;height:24px;fill:currentColor}
   #music::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--sky);opacity:0}
   #music.playing::after{animation:ping 1.8s ease-out infinite}
@@ -744,6 +749,7 @@
     .ahoy{margin-top:2.6rem}
     footer{font-size:.85rem;padding-left:1rem;padding-right:1rem}
     #music{top:calc(.7rem + env(safe-area-inset-top));bottom:auto;right:.7rem;width:42px;height:42px;background:rgba(255,255,255,.9)}
+    #musicHint{top:calc(3.6rem + env(safe-area-inset-top));bottom:auto;right:.7rem}
     #music svg{width:19px;height:19px}
     /* hero: keep the date closer to the first screen */
     .duo{width:min(340px,82vw)}
@@ -787,8 +793,9 @@
     venue:            "Victory Chapel Christian Center – Tagum",
     address:          "Prk. Tadena, Brgy. Mankilam, 8100 Tagum City, Philippines",
     mapUrl:           "https://www.google.com/maps/search/?api=1&query=Victory+Chapel+Christian+Center+Tagum+Mankilam+Tagum+City",
-    reception:        "Reception details to follow", // e.g. "Lunch at Casa Rosa Garden"
-    receptionAddress: "",
+    reception:        "St. Therese Subdivision", // e.g. "Lunch at Casa Rosa Garden"
+    receptionAddress: "Tagum City, Davao del Norte",
+    receptionMapUrl:  "https://maps.app.goo.gl/dYU5DBEji5ScPqC4A",
     rsvpContact:      "",                       // e.g. "Text or call 0917 123 4567"
     rsvpBy:           "",                       // e.g. "January 5, 2027"
     family:           "The Gallo Family"
@@ -835,6 +842,7 @@
   <svg class="on" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
   <svg class="off" viewBox="0 0 24 24"><path d="M4.27 3 3 4.27l9 9v.28A4 4 0 1 0 14 17v-1.73L19.73 21 21 19.73 4.27 3zM14 7h4V3h-6v5.18l2 2z"/></svg>
 </button>
+<div id="musicHint" role="status">Tap the &#9835; button to play our song</div>
 
 <div id="progress" aria-hidden="true"></div>
 
@@ -1045,6 +1053,7 @@
           <p class="strong" data-event="reception"></p>
           <p data-event="receptionAddress"></p>
           <p>With Alexzon's birthday celebration</p>
+          <a class="map" data-event-href="receptionMapUrl" target="_blank" rel="noopener">Open in Maps &rarr;</a>
         </article>
         <article class="card reveal" style="--d:.36s">
           <div class="icon"><svg viewBox="0 0 24 24"><path d="M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3c-.5 1.5-2 2.5-4 2.5S8.5 4.5 8 3z"/></svg></div>
@@ -1537,9 +1546,10 @@
         playing = true; tick(); timer = setInterval(tick, BEAT * 1000);
       },
       pause() { playing = false; clearInterval(timer); timer = null; if (ctx) ctx.suspend(); },
-      // a soft "pop" for balloons (silent while the music is muted)
+      // a soft "pop" for balloons (the caller only asks for it while music is on)
       pop() {
-        if (!ctx || !playing) return;
+        if (!ctx) init();
+        if (ctx.state === 'suspended') { const r = ctx.resume(); if (r && r.catch) r.catch(() => {}); }
         const len = Math.floor(0.09 * ctx.sampleRate), buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0);
         for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 4);
         const s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
@@ -1549,15 +1559,55 @@
     };
   })();
 
-  const musicBtn = $('#music');
-  let userPaused = false;
-  musicBtn.addEventListener('click', () => {
-    if (Music.playing) { Music.pause(); userPaused = true; } else { Music.play(); userPaused = false; }
-    musicBtn.classList.toggle('playing', Music.playing);
-  });
+  /* ---------- the song: "Celebration" by Forrest Frank ----------
+     Plays the MP3 named below from this folder, on repeat.
+     If the file is missing or can't play, the music box above plays instead. */
+  const SONG_FILE = 'celebration.mp3';
+  const musicBtn = $('#music'), hint = $('#musicHint');
+  const song = new Audio();
+  song.loop = true; song.preload = 'auto'; song.src = SONG_FILE;
+  let useBox = false, wantSong = false, userPaused = false, hiddenPause = false, hintTimer;
+  const isPlaying = () => useBox ? Music.playing : !song.paused;
+  const syncBtn = () => musicBtn.classList.toggle('playing', isPlaying());
+  const showHint = () => { hint.classList.add('show'); clearTimeout(hintTimer); hintTimer = setTimeout(hideHint, 7000); };
+  const hideHint = () => hint.classList.remove('show');
+  function fallBack() {
+    if (useBox) return;
+    useBox = true;
+    song.pause();
+    if (wantSong && !userPaused) Music.play();
+    syncBtn();
+  }
+  song.addEventListener('error', fallBack);
+  song.addEventListener('play', syncBtn);
+  song.addEventListener('pause', syncBtn);
+  const startSong = () => {
+    const p = song.play();
+    // the browser refused to start the song (some phones): point guests to the music button
+    if (p && p.catch) p.catch(err => { if (err && err.name === 'NotAllowedError') showHint(); syncBtn(); });
+  };
+
+  function playSong() {
+    wantSong = true; userPaused = false; hideHint();
+    if (useBox) Music.play(); else startSong();
+    syncBtn();
+  }
+  function pauseSong() {
+    userPaused = true; hideHint();
+    if (useBox) Music.pause(); else song.pause();
+    syncBtn();
+  }
+  musicBtn.addEventListener('click', () => { isPlaying() ? pauseSong() : playSong(); });
+  // pause while the guest is in another app or tab, and carry on when they come back
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && Music.playing) { Music.pause(); musicBtn.classList.remove('playing'); }
-    else if (!document.hidden && !userPaused && musicBtn.classList.contains('show') && !Music.playing) { Music.play(); musicBtn.classList.add('playing'); }
+    if (!wantSong) return;
+    if (document.hidden) {
+      if (isPlaying()) { hiddenPause = true; if (useBox) Music.pause(); else song.pause(); }
+    } else if (hiddenPause) {
+      hiddenPause = false;
+      if (!userPaused) { if (useBox) Music.play(); else startSong(); }
+    }
+    setTimeout(syncBtn, 300);
   });
 
   /* ---------- open the envelope ---------- */
@@ -1567,7 +1617,7 @@
     if (opened) return; opened = true;
     env.classList.add('open');
     intro.classList.add('opening');
-    try { Music.play(); musicBtn.classList.add('playing'); } catch (e) {}
+    try { playSong(); } catch (e) {}
     const r = $('.seal').getBoundingClientRect();
     burst(r.left + r.width / 2, r.top + r.height / 2, 26);
     setTimeout(() => {
@@ -1724,7 +1774,7 @@
       b.classList.add('popped');
       const r = b.getBoundingClientRect();
       burst(r.left + r.width / 2, r.top + r.width / 2, 18);
-      Music.pop();
+      if (isPlaying()) Music.pop();
       setTimeout(() => {
         const left = b.style.left; b.remove();
         box.appendChild(makeBalloon(left, rnd(44, 70) | 0, rnd(17, 27).toFixed(1), 0));

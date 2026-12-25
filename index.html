@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Dedication of Alexzon Jay M. Gallo</title>
-<meta name="claude:search" content="An animated invitation website for a baby's child dedication. Guests open a sealed envelope, then scroll through a sky-blue, white and light-brown page with balloons, flag garlands, a countdown, event details, a godparents list with a name finder, a prayer and RSVP. Also known as a christening or dedication e-invite.">
+<title>The Dedication of Alexzon &amp; Zcyreill</title>
+<meta name="claude:search" content="An animated invitation website for the child dedication of two brothers, Alexzon and Zcyreill, with Alexzon's birthday celebrated on the same day. Guests open a sealed envelope, then scroll through a sky-blue, white and light-brown page with balloons, flag garlands, a countdown, event details, godparent lists for each child with a name finder, a prayer and RSVP. Also known as a christening or dedication e-invite.">
 <style>:root{color-scheme:light}</style>
-<meta name="description" content="You are lovingly invited to the Child Dedication of Alexzon Jay M. Gallo.">
-<meta property="og:title" content="The Dedication of Alexzon Jay M. Gallo">
-<meta property="og:description" content="A little blessing awaits. You are lovingly invited.">
+<meta name="description" content="You are lovingly invited to the Child Dedication of Alexzon Jay M. Gallo and Zcyreill Prince Latras.">
+<meta property="og:title" content="The Dedication of Alexzon &amp; Zcyreill">
+<meta property="og:description" content="Two little blessings, one big day. You are lovingly invited.">
 <meta property="og:image" content="https://marissebeulah.github.io/alexzon-dedication/Alexzon.jpg">
 <meta property="og:url" content="https://marissebeulah.github.io/alexzon-dedication/">
 <meta property="og:type" content="website">
@@ -120,7 +120,7 @@
     transition:transform 1.1s var(--ease) .6s;
   }
   .letter .l1{font-family:var(--serif);letter-spacing:.3em;text-transform:uppercase;font-size:.68rem;color:var(--brown)}
-  .letter .l2{font-family:var(--script);font-size:2.1rem;color:var(--sky-deep);line-height:1.2}
+  .letter .l2{font-family:var(--script);font-size:clamp(1.5rem,6.4vw,1.9rem);color:var(--sky-deep);line-height:1.25;white-space:nowrap}
   .letter .l3{font-family:var(--serif);font-style:italic;font-size:.9rem;color:var(--cocoa)}
   .env-front{
     position:absolute;inset:0;z-index:3;border-radius:12px;
@@ -128,7 +128,7 @@
     clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%);
   }
   .env-front::after{
-    content:"Alexzon Jay";position:absolute;left:0;right:0;bottom:12%;text-align:center;
+    content:"Alexzon & Zcyreill";position:absolute;left:0;right:0;bottom:12%;text-align:center;
     font-family:var(--script);font-size:1.4rem;color:var(--brown);opacity:.7
   }
   .env-flap{
@@ -144,7 +144,7 @@
     transform:translate(-50%,-50%);
     background:radial-gradient(circle at 35% 30%,#a6dcf6,#5ea8d4 58%,#3e82b0);
     box-shadow:0 6px 16px rgba(62,130,176,.45), inset 0 -4px 8px rgba(0,0,0,.15), inset 0 3px 6px rgba(255,255,255,.5);
-    display:grid;place-items:center;color:#fff;font-family:var(--script);font-size:1.9rem;
+    display:grid;place-items:center;color:#fff;font-family:var(--script);font-size:1.6rem;
     transition:transform .5s var(--ease), opacity .5s;
   }
   .seal::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.55)}
@@ -165,7 +165,7 @@
   }
   .eyebrow::before,.eyebrow::after{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--latte))}
   .eyebrow::after{transform:scaleX(-1)}
-  .title{font-family:var(--script);font-weight:400;font-size:clamp(2.8rem,7vw,4.6rem);line-height:1.15;color:var(--cocoa)}
+  .title{font-family:var(--script);font-weight:400;font-size:clamp(2.8rem,7vw,4.6rem);line-height:1.15;color:var(--cocoa);text-wrap:balance}
   .center{text-align:center}
   .divider{display:flex;align-items:center;justify-content:center;gap:.8rem;margin:1.4rem auto;color:var(--latte)}
   .divider span{width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--latte))}
@@ -194,38 +194,43 @@
   @keyframes spin{to{transform:translateX(-50%) rotate(360deg)}}
   .hero-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
 
-  .portrait{position:relative;margin:2rem 0 1.6rem;width:min(330px,72vw)}
-  .halo{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(169,216,242,.85) 0%,rgba(169,216,242,0) 68%);animation:pulse 5s ease-in-out infinite}
+  .duo{position:relative;display:flex;justify-content:center;align-items:flex-end;margin:2rem 0 1.4rem;width:min(460px,88vw)}
+  .halo{position:absolute;inset:-16% -8%;border-radius:50%;background:radial-gradient(closest-side,rgba(169,216,242,.85) 0%,rgba(169,216,242,0) 100%);animation:pulse 5s ease-in-out infinite}
   @keyframes pulse{50%{transform:scale(1.07);opacity:.75}}
-  .orbit{position:absolute;left:50%;top:44%;width:128%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
-    border:1.5px dashed rgba(154,118,86,.45);animation:orbit 40s linear infinite}
-  .orbit.two{width:146%;border:1px solid rgba(94,168,212,.35);animation-duration:70s;animation-direction:reverse}
-  .orbit i{position:absolute;width:12px;height:12px;color:var(--latte)}
-  .orbit i svg{width:100%;height:100%;fill:currentColor}
-  .orbit i:nth-child(1){top:-6px;left:calc(50% - 6px)}
-  .orbit i:nth-child(2){bottom:12%;left:4%;color:var(--sky-deep)}
-  .orbit i:nth-child(3){bottom:12%;right:4%}
-  @keyframes orbit{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  .portrait{position:relative;width:52%;flex:none}
+  .portrait + .portrait{margin-left:-5%}
+  .portrait .tilt{display:block;transform:rotate(-5deg)}
+  .portrait.b .tilt{transform:rotate(5deg) translateY(-6%)}
+  .portrait.a{z-index:2}
+  .portrait-tag{position:absolute;left:50%;bottom:-.9rem;z-index:3;transform:translateX(-50%);white-space:nowrap;
+    padding:.2rem .9rem;border-radius:99px;background:#fff;font-family:var(--script);font-size:1.35rem;line-height:1.3;color:var(--brown);
+    box-shadow:0 0 0 1px rgba(201,165,130,.45),0 8px 18px -10px rgba(94,70,52,.5)}
   .frame{
-    position:relative;aspect-ratio:4/5;border-radius:999px 999px 30px 30px;overflow:hidden;
-    background:#fff;border:10px solid #fff;
-    box-shadow:0 0 0 1px rgba(201,165,130,.55),0 0 0 9px rgba(255,255,255,.55),0 40px 80px -30px rgba(62,130,176,.55);
+    position:relative;display:block;aspect-ratio:4/5;border-radius:999px 999px 26px 26px;overflow:hidden;
+    background:#fff;border:8px solid #fff;
+    box-shadow:0 0 0 1px rgba(201,165,130,.55),0 0 0 7px rgba(255,255,255,.55),0 40px 80px -30px rgba(62,130,176,.55);
   }
   .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:scale(1.12);transition:transform 2.4s var(--ease)}
   .hero.play .frame img{transform:scale(1)}
+  /* Zcyreill's photo is a full-length shot: zoom in on his face */
+  .frame.zoom img{object-position:50% 40%;transform-origin:58% 40%;transform:scale(2.35)}
+  .hero.play .frame.zoom img{transform:scale(2.1)}
+  .portrait.b .frame{animation-delay:-3s}
   .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 62%);transform:translateX(-120%)}
   .hero.play .frame::after{animation:shine 2.2s ease 1.2s}
   @keyframes shine{to{transform:translateX(120%)}}
 
   .hero .pre{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,2.6vw,1.35rem);color:var(--brown)}
   .name{font-weight:400;line-height:1;margin:.2rem 0 .4rem}
-  .name .first{display:block;font-family:var(--script);font-size:clamp(3.6rem,13vw,7.4rem);color:var(--cocoa);padding:.15em .2em .05em;
-    text-shadow:0 10px 30px rgba(94,168,212,.25)}
+  .name .kid{display:block}
+  .name .first{display:block;font-family:var(--script);font-size:clamp(3rem,11vw,5.8rem);color:var(--cocoa);padding:.12em .2em .02em;
+    text-shadow:0 10px 30px rgba(94,168,212,.25);white-space:nowrap}
+  .name .amp{display:block;font-family:var(--script);font-size:clamp(2rem,6vw,3rem);line-height:1;color:var(--latte);margin:.35em 0 -.05em}
   .name .first span{display:inline-block;opacity:0;transform:translateY(.4em) scale(.9);filter:blur(8px)}
-  .hero.play .name .first span{animation:letterIn 1s var(--ease) forwards;animation-delay:calc(.5s + var(--i) * .07s)}
+  .hero.play .name .first span{animation:letterIn 1s var(--ease) forwards;animation-delay:calc(.5s + var(--i) * .05s)}
   @keyframes letterIn{to{opacity:1;transform:none;filter:none}}
   .name .last{display:block;font-family:var(--serif);font-weight:500;letter-spacing:.5em;text-transform:uppercase;
-    font-size:clamp(1rem,2.8vw,1.4rem);color:var(--cocoa);margin-top:.3rem;padding-left:.5em}
+    font-size:clamp(.92rem,2.5vw,1.2rem);color:var(--cocoa);margin-top:.2rem;padding-left:.5em}
   .date-pill{
     margin-top:1.6rem;display:inline-flex;align-items:center;gap:.7rem;padding:.75rem 1.6rem;border-radius:99px;
     background:rgba(255,255,255,.75);border:1px solid rgba(201,165,130,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
@@ -260,6 +265,10 @@
   .polaroid img{aspect-ratio:1;object-fit:cover;object-position:50% 30%;border-radius:2px;background:var(--sky-soft)}
   .polaroid figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--script);font-size:1.7rem;color:var(--brown)}
   .tape{position:absolute;top:-14px;left:50%;width:110px;height:30px;transform:translateX(-50%) rotate(3deg);background:rgba(169,216,242,.65);backdrop-filter:blur(2px)}
+  .pola-pair{display:flex;justify-content:center;align-items:flex-start;width:100%;max-width:470px;margin:0 auto;padding:.6rem 0 1.4rem}
+  .pola-pair .polaroid{width:58%;max-width:none;margin:0;padding:10px 10px 48px;flex:none}
+  .pola-pair .polaroid + .polaroid{margin-left:-14%;margin-top:20%;z-index:1}
+  .pola-pair .polaroid figcaption{font-size:1.45rem;bottom:10px}
   .story-text p{font-size:1.06rem;margin-top:1rem;color:#5b4a3d}
   .story-text p.big{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,1.6rem);line-height:1.5;color:var(--cocoa);font-style:italic}
   .sig{font-family:var(--script);font-size:2rem;color:var(--sky-deep);margin-top:1.2rem}
@@ -332,6 +341,43 @@
   .gp-list li.match{background:#fff;box-shadow:0 0 0 2px var(--sky-deep),0 10px 26px -10px rgba(62,130,176,.7);animation:glow 1.4s ease-in-out infinite alternate}
   @keyframes glow{to{box-shadow:0 0 0 2px var(--latte),0 10px 30px -8px rgba(201,165,130,.9)}}
 
+  /* switch between each child's godparents */
+  .gp-tabs{display:inline-flex;gap:.35rem;padding:.4rem;margin-top:1.2rem;border-radius:99px;max-width:100%;
+    background:rgba(255,255,255,.88);border:1px solid rgba(201,165,130,.35);box-shadow:0 16px 34px -22px rgba(94,70,52,.6)}
+  .gp-tab{position:relative;display:flex;align-items:center;gap:.6rem;padding:.35rem 1.15rem .35rem .35rem;border:0;border-radius:99px;
+    background:none;cursor:pointer;font:inherit;color:var(--brown);text-align:left;-webkit-tap-highlight-color:transparent;
+    transition:background .4s,color .4s,box-shadow .4s,transform .25s}
+  .gp-tab img{width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(201,165,130,.45)}
+  .gp-tab b{display:block;font-family:var(--script);font-weight:400;font-size:1.75rem;line-height:1.05;color:var(--cocoa)}
+  .gp-tab small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .gp-tab[aria-selected="true"]{background:linear-gradient(140deg,var(--sky-soft),#d3ebf9);color:#3e82b0;box-shadow:0 10px 22px -14px rgba(62,130,176,.9)}
+  .gp-tab:active{transform:scale(.96)}
+  .gp-tab:focus-visible{outline:3px dashed var(--sky-deep);outline-offset:3px}
+  .gp-tab.hit::after{content:"";position:absolute;top:4px;right:8px;width:10px;height:10px;border-radius:50%;background:var(--sky-deep);
+    box-shadow:0 0 0 2px #fff;animation:ping2 1.4s ease-in-out infinite alternate}
+  @keyframes ping2{to{background:var(--latte);transform:scale(1.25)}}
+  .gp-panel{animation:panelIn .6s var(--ease)}
+  @keyframes panelIn{from{opacity:0;transform:translateY(14px)}}
+
+  /* Alexzon's birthday: date tiles */
+  .bday-dates{display:flex;justify-content:center;align-items:center;gap:clamp(.6rem,3vw,1.4rem);margin-top:1.6rem}
+  .bday-tile{width:118px;border-radius:20px;overflow:hidden;background:#fff;text-align:center;
+    box-shadow:0 20px 40px -24px rgba(94,70,52,.6),0 0 0 1px rgba(201,165,130,.35)}
+  .bday-tile small{display:block;padding:.35rem .4rem;font-size:.64rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    color:#fff;background:linear-gradient(120deg,var(--brown),var(--latte))}
+  .bday-tile b{display:block;font-family:var(--serif);font-weight:500;font-size:2.8rem;line-height:1.1;color:var(--cocoa);margin-top:.3rem}
+  .bday-tile span{display:block;padding-bottom:.6rem;font-family:var(--serif);font-style:italic;color:var(--brown)}
+  .bday-tile.now small{background:linear-gradient(120deg,var(--sky-deep),#7cc0e6)}
+  .bday-tile{--rt:-3deg;transform:rotate(var(--rt))}
+  .bday-tile.now{--rt:3deg}
+  .bday-arrow{width:44px;height:24px;flex:none;color:var(--latte)}
+  .bday-arrow svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .in .bday-tile{animation:tileIn .8s cubic-bezier(.34,1.56,.64,1) both}
+  @keyframes tileIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:rotate(var(--rt))}}
+  .in .bday-tile.now{animation-delay:.35s}
+  .in .bday-arrow svg{animation:nudge 1.6s ease-in-out .9s infinite}
+  @keyframes nudge{50%{transform:translateX(5px)}}
+
   /* ---------- prayer ---------- */
   .prayer{background:var(--white);text-align:center}
   .prayer-box{max-width:780px;margin:2.4rem auto 0;padding:clamp(2rem,5vw,3.4rem);border-radius:36px;position:relative;
@@ -345,22 +391,35 @@
   .rsvp{background:linear-gradient(180deg,#fff 0%,var(--sky-soft) 100%);text-align:center;padding-bottom:0}
   .rsvp p.lead{max-width:600px;margin:1rem auto 0;font-size:1.08rem;color:#6a5848}
   .rsvp .contact{font-family:var(--serif);font-size:1.35rem;color:var(--cocoa);margin-top:1rem}
-  .sea{position:relative;height:230px;margin-top:4rem;overflow:hidden}
+  /* the sea runs edge to edge: cancel the section's side padding */
+  .sea{position:relative;height:200px;margin:1.2rem -1.4rem 0;overflow:hidden}
   .wave{position:absolute;left:0;width:200%;height:100%;bottom:0;background-repeat:repeat-x;background-size:50% 100%}
   .wave.w1{bottom:-10px;opacity:.55;animation:waves 16s linear infinite;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 120' preserveAspectRatio='none'%3E%3Cpath d='M0 60 Q100 20 200 60 T400 60 T600 60 T800 60 V120 H0Z' fill='%23a9d8f2'/%3E%3C/svg%3E")}
-  .wave.w2{bottom:-30px;opacity:.75;animation:waves 11s linear infinite reverse;
+  .wave.w2{bottom:-30px;z-index:2;opacity:.75;animation:waves 11s linear infinite reverse;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 120' preserveAspectRatio='none'%3E%3Cpath d='M0 70 Q100 35 200 70 T400 70 T600 70 T800 70 V120 H0Z' fill='%237cc0e6'/%3E%3C/svg%3E")}
-  .wave.w3{bottom:-55px;animation:waves 8s linear infinite;
+  .wave.w3{bottom:-55px;z-index:3;animation:waves 8s linear infinite;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 120' preserveAspectRatio='none'%3E%3Cpath d='M0 75 Q100 45 200 75 T400 75 T600 75 T800 75 V120 H0Z' fill='%235ea8d4'/%3E%3C/svg%3E")}
   @keyframes waves{to{transform:translateX(-50%)}}
-  .boat{position:absolute;bottom:92px;left:-120px;width:110px;animation:sail 34s linear infinite;z-index:1}
+  /* the boat rides between the waves: the front two wash over its hull */
+  .boat{position:absolute;bottom:52px;left:-120px;width:110px;animation:sail 34s linear infinite;z-index:1}
   .boat svg{width:100%;animation:bob 3s ease-in-out infinite;transform-origin:50% 80%}
   @keyframes sail{to{transform:translateX(calc(100vw + 240px))}}
   @keyframes bob{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-8px)}}
-  .ahoy{position:absolute;left:0;right:0;bottom:120px;font-family:var(--script);font-size:clamp(2rem,5vw,2.8rem);color:var(--cocoa);z-index:2}
-  footer{background:#5ea8d4;color:#fff;text-align:center;padding:1.4rem 1rem 2rem;font-size:.9rem;letter-spacing:.06em;position:relative;z-index:2}
+  /* sits above the sea, so the boat never sails through the words */
+  .ahoy{position:relative;margin-top:3.4rem;font-family:var(--script);font-size:clamp(2rem,5vw,2.8rem);line-height:1.3;color:var(--cocoa);text-align:center}
+  footer{background:#5ea8d4;color:#fff;text-align:center;padding:1.4rem 1.2rem 2rem;font-size:.9rem;letter-spacing:.04em;line-height:1.65;position:relative;z-index:2}
   footer .fam{font-family:var(--script);font-size:1.9rem;letter-spacing:0;display:block;line-height:1.2}
+  footer .nw{white-space:nowrap}
+  .credit{max-width:420px;margin:1.4rem auto 0;padding-top:1.2rem;border-top:1px dashed rgba(255,255,255,.55);
+    display:flex;flex-direction:column;align-items:center;gap:.35rem}
+  .credit-label{font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+  .credit-name{font-family:var(--serif);font-weight:600;font-size:1.4rem;letter-spacing:.02em;line-height:1.2}
+  .credit-co{display:inline-flex;align-items:center;gap:.5rem;margin-top:.2rem;padding:.4rem 1rem .4rem .45rem;border-radius:99px;
+    background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);font-size:.82rem;font-weight:500;letter-spacing:.03em;line-height:1.3;text-align:left}
+  .credit-co i{width:26px;height:26px;flex:none;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--sky-deep)}
+  .credit-co svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .credit-co b{font-weight:700;letter-spacing:.12em}
 
   /* ---------- music button ---------- */
   #music{position:fixed;right:1.2rem;bottom:calc(1.2rem + env(safe-area-inset-bottom));z-index:60;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;
@@ -432,7 +491,7 @@
   /* polaroid is "dropped" onto the page */
   .polaroid.reveal{transform:translateY(-70px) rotate(14deg) scale(1.06);
     transition:opacity .9s var(--ease),transform 1.5s cubic-bezier(.34,1.56,.64,1)}
-  .polaroid.reveal.in{transform:rotate(-4deg)}
+  .polaroid.reveal.in{transform:rotate(var(--rot,-4deg))}
   @media (hover:hover){.polaroid.reveal.in:hover{transform:rotate(0) scale(1.03);transition:transform .6s var(--ease)}}
   .tape{animation:tape 5s ease-in-out infinite}
   @keyframes tape{50%{transform:translateX(-50%) rotate(-2deg)}}
@@ -563,19 +622,19 @@
     color:#fff;font-size:.85rem;font-weight:600;letter-spacing:.2em}
 
   /* =====================================================
-     KUYA ZCYREILL'S BIRTHDAY
+     ALEXZON'S BIRTHDAY CHIP & MEET KUYA ZCYREILL
      ===================================================== */
-  .kuya-chip{margin-top:1rem;display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1.15rem .5rem .6rem;border-radius:99px;
+  .bday-chip{margin-top:1rem;display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1.15rem .5rem .6rem;border-radius:99px;
     background:linear-gradient(120deg,rgba(255,255,255,.85),rgba(241,230,216,.85));border:1px dashed rgba(201,165,130,.8);
     font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--cocoa);text-decoration:none;
     box-shadow:0 10px 24px -16px rgba(94,70,52,.5);transition:transform .3s var(--ease)}
-  .kuya-chip b{font-weight:600;font-style:normal;color:var(--sky-deep)}
-  .kuya-chip i{width:30px;height:30px;flex:none;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--brown);
+  .bday-chip b{font-weight:600;font-style:normal;color:var(--sky-deep)}
+  .bday-chip i{width:30px;height:30px;flex:none;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--brown);
     box-shadow:0 0 0 1px rgba(201,165,130,.4)}
-  .kuya-chip svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-  .kuya-chip svg .flame{fill:#f2b25c;stroke:none;transform-box:fill-box;transform-origin:50% 100%;animation:flicker .9s ease-in-out infinite alternate}
+  .bday-chip svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .bday-chip svg .flame{fill:#f2b25c;stroke:none;transform-box:fill-box;transform-origin:50% 100%;animation:flicker .9s ease-in-out infinite alternate}
   @keyframes flicker{from{transform:scale(1,1) rotate(-4deg)}to{transform:scale(.8,1.15) rotate(4deg)}}
-  @media (hover:hover){.kuya-chip:hover{transform:translateY(-2px)}}
+  @media (hover:hover){.bday-chip:hover{transform:translateY(-2px)}}
 
   .kuya{background:linear-gradient(180deg,var(--cream) 0%,#fff7ec 50%,var(--cream) 100%);overflow:hidden}
   .kuya-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
@@ -621,8 +680,8 @@
   /* ---------- responsive ---------- */
   /* laptops with short screens: shrink the photo so the date stays above the fold */
   @media (min-width:601px) and (max-height:900px){
-    .portrait{width:min(330px,34vh);margin:1.4rem 0 1.1rem}
-    .name .first{font-size:clamp(3.4rem,10vh,7.4rem)}
+    .duo{width:min(460px,50vh);margin:1.4rem 0 1.2rem}
+    .name .first{font-size:clamp(2.8rem,8vh,5.8rem)}
     .date-pill{margin-top:1.1rem}
   }
   @media (max-width:820px){
@@ -640,7 +699,13 @@
     .cloud{scale:.6}
     .rays{width:900px;height:900px;top:-25%}
     .sun{width:420px;height:420px;top:-140px}
-    .portrait{margin:1.6rem 0 1.2rem}
+    .duo{margin:1.8rem 0 1.6rem}
+    .portrait-tag{font-size:1.15rem;padding:.15rem .75rem}
+    .frame{border-width:6px}
+    .pola-pair .polaroid{padding:8px 8px 40px}
+    .pola-pair .polaroid figcaption{font-size:1.2rem;bottom:8px}
+    .bday-tile{width:104px}
+    .bday-tile b{font-size:2.4rem}
     .date-pill{font-size:1rem;padding:.6rem 1.3rem;gap:.15rem .5rem;margin-top:1.2rem;border-radius:26px}
     .pill-time{flex-basis:100%;text-align:center;line-height:1.3}
     .pill-time::before{content:none}
@@ -653,7 +718,7 @@
     .kuya-thumbs{gap:.8rem;margin-top:2.4rem}
     .kuya-thumb .gal-cap{font-size:1.2rem;padding:1.5rem .6rem .45rem}
     .kuya-badge{width:80px;height:80px;font-size:1.2rem;top:-18px;left:-10px}
-    .kuya-chip{font-size:.95rem}
+    .bday-chip{font-size:.95rem}
     #lightbox{padding:4.2rem .7rem 5.6rem}
     .lb-fig img{max-width:94vw;border-width:5px;max-height:calc(100vh - 12rem);max-height:calc(100svh - 12rem)}
     .lb-fig figcaption{font-size:1.75rem}
@@ -679,11 +744,21 @@
     .prayer-box{border-radius:28px}
     .pb-bg{border-radius:26px}
     .prayer-box::before{border-radius:20px;inset:10px}
-    .sea{height:190px;margin-top:3rem}
-    .boat{width:78px;bottom:78px}
-    .ahoy{bottom:104px}
-    #music{top:calc(.8rem + env(safe-area-inset-top));bottom:auto;right:.8rem;width:46px;height:46px}
-    #music svg{width:21px;height:21px}
+    .sea{height:160px;margin:.8rem -1.1rem 0}
+    .boat{width:76px;bottom:34px}
+    .ahoy{margin-top:2.6rem}
+    footer{font-size:.85rem;padding-left:1rem;padding-right:1rem}
+    .credit-name{font-size:1.25rem}
+    .credit-co{font-size:.78rem}
+    #music{top:calc(.7rem + env(safe-area-inset-top));bottom:auto;right:.7rem;width:42px;height:42px;background:rgba(255,255,255,.9)}
+    #music svg{width:19px;height:19px}
+    /* hero: keep the date closer to the first screen */
+    .duo{width:min(340px,82vw)}
+    .name .first{font-size:clamp(2.7rem,11vw,3.6rem)}
+    /* story polaroids stay inside the screen */
+    .pola-pair{max-width:340px}
+    .pola-pair .polaroid{width:52%}
+    .pola-pair .polaroid + .polaroid{margin-left:-6%}
     #dock a{min-width:0;padding:.45rem .6rem .35rem}
   }
   @media (max-width:420px){
@@ -691,6 +766,11 @@
     .eyebrow::before,.eyebrow::after{width:20px}
     .gp-list{grid-template-columns:1fr 1fr}
     .gp-list li{font-size:1.05rem;padding:.5rem .6rem}
+    .gp-tabs{gap:.2rem;padding:.3rem}
+    .gp-tab{gap:.45rem;padding:.3rem .8rem .3rem .3rem}
+    .gp-tab img{width:36px;height:36px}
+    .gp-tab b{font-size:1.45rem}
+    .gp-tab small{font-size:.58rem;letter-spacing:.1em}
   }
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important}
@@ -742,18 +822,18 @@
   <div class="balloons" id="introBalloons" aria-hidden="true"></div>
   <div class="intro-top">
     <div class="small">You are invited</div>
-    <h2>A little blessing awaits</h2>
+    <h2>Two little blessings await</h2>
   </div>
   <button class="envelope" id="envelope" aria-label="Open the invitation">
     <span class="env-back"></span>
     <span class="letter">
       <span class="l1">Child Dedication</span>
-      <span class="l2">Alexzon Jay</span>
+      <span class="l2">Alexzon &amp; Zcyreill</span>
       <span class="l3">you are lovingly invited</span>
     </span>
     <span class="env-front"></span>
     <span class="env-flap"></span>
-    <span class="seal">AJ</span>
+    <span class="seal">A&amp;Z</span>
   </button>
   <div class="intro-hint">Tap the seal to open</div>
 </div>
@@ -799,82 +879,122 @@
     <div class="hero-inner">
       <div class="eyebrow fade-up" style="--d:.2s">Child Dedication</div>
 
-      <div class="portrait fade-up" style="--d:.1s">
+      <div class="duo">
         <div class="halo"></div>
-        <div class="orbit two"></div>
-        <div class="orbit">
-          <i><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></i>
-          <i><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></i>
-          <i><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></i>
+        <div class="portrait a fade-up" style="--d:.1s">
+          <span class="tilt">
+            <span class="frame"><img src="Alexzon.jpg" alt="Baby Alexzon Jay smiling"></span>
+            <span class="portrait-tag">Alexzon</span>
+          </span>
         </div>
-        <div class="frame"><img src="Alexzon.jpg" alt="Baby Alexzon Jay smiling"></div>
+        <div class="portrait b fade-up" style="--d:.3s">
+          <span class="tilt">
+            <span class="frame zoom"><img src="photos/zcyreill-3.jpg" alt="Zcyreill Prince smiling in a vest and tie"></span>
+            <span class="portrait-tag">Kuya Zcyreill</span>
+          </span>
+        </div>
+        <i class="twinkle" aria-hidden="true" style="top:4%;left:-2%;--s:14px;--dl:1.4s"></i>
+        <i class="twinkle" aria-hidden="true" style="top:-4%;right:2%;--s:12px;--c:var(--sky-deep);--dl:2.2s;--t:2.6s"></i>
+        <i class="twinkle" aria-hidden="true" style="bottom:20%;left:47%;--s:16px;--dl:2.8s;--t:3.4s"></i>
       </div>
 
       <p class="pre fade-up" style="--d:.4s">With grateful hearts, we invite you to the dedication of</p>
       <h1 class="name">
-        <span class="first" id="firstName">Alexzon Jay</span>
-        <span class="last fade-up" style="--d:1.5s">M. Gallo</span>
+        <span class="kid">
+          <span class="first" data-start="0">Alexzon Jay</span>
+          <span class="last fade-up" style="--d:1.05s">M. Gallo</span>
+        </span>
+        <span class="amp fade-up" style="--d:1.15s">&amp;</span>
+        <span class="kid">
+          <span class="first" data-start="14">Zcyreill Prince</span>
+          <span class="last fade-up" style="--d:1.95s">Latras</span>
+        </span>
         <i class="twinkle" aria-hidden="true" style="top:6%;left:3%;--s:16px;--dl:2.2s"></i>
         <i class="twinkle" aria-hidden="true" style="top:0;right:7%;--s:12px;--c:var(--sky-deep);--dl:3s;--t:2.6s"></i>
         <i class="twinkle" aria-hidden="true" style="bottom:30%;right:0;--s:18px;--dl:3.6s;--t:3.4s"></i>
         <i class="twinkle" aria-hidden="true" style="bottom:18%;left:12%;--s:11px;--c:var(--sky-deep);--dl:4.2s"></i>
       </h1>
-      <div class="date-pill fade-up" style="--d:1.9s">
+      <div class="date-pill fade-up" style="--d:2.1s">
         <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
         <span data-event="dateText"></span><span class="pill-time" data-event="timeShort"></span>
       </div>
-      <a class="kuya-chip fade-up" style="--d:2.15s" href="#kuya">
+      <a class="bday-chip fade-up" style="--d:2.3s" href="#birthday">
         <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21h16M5 21v-7h14v7M5 16.5c2 1.3 3.5 1.3 5 0s3-1.3 4.5 0 3 1.3 4.5 0"/><path d="M12 14v-3.5"/><path class="flame" d="M12 9.5c-1.3-1.1-1.3-2.6 0-4.5 1.3 1.9 1.3 3.4 0 4.5z"/></svg></i>
-        <span>Also celebrating <b>Kuya Zcyreill's</b> birthday!</span>
+        <span>Plus <b>Alexzon's birthday</b> celebration!</span>
       </a>
-      <a class="scroll-cue fade-up" style="--d:2.4s" href="#verse" aria-label="Scroll down"><i></i>Scroll</a>
+      <a class="scroll-cue fade-up" style="--d:2.5s" href="#verse" aria-label="Scroll down"><i></i>Scroll</a>
     </div>
   </section>
 
   <!-- ================= VERSE ================= -->
   <section class="verse" id="verse">
     <blockquote class="reveal">
-      <p>I prayed for this child, and the Lord has granted me what I asked of Him. So now I give him to the Lord. For his whole life he will be given over to the Lord.</p>
-      <cite>1 Samuel 1:27&ndash;28</cite>
+      <p>Children are a heritage from the Lord, offspring a reward from Him.</p>
+      <cite>Psalm 127:3</cite>
     </blockquote>
   </section>
 
   <!-- ================= STORY ================= -->
   <section class="story" id="story">
     <div class="wrap story-grid">
-      <figure class="polaroid reveal">
-        <span class="tape"></span>
-        <img src="Alexzon.jpg" alt="Alexzon Jay in a ship ahoy shirt">
-        <figcaption>our little captain</figcaption>
-      </figure>
+      <div class="pola-pair">
+        <figure class="polaroid reveal" style="--rot:-6deg">
+          <span class="tape"></span>
+          <img src="Alexzon.jpg" alt="Alexzon Jay in a ship ahoy shirt">
+          <figcaption>our little captain</figcaption>
+        </figure>
+        <figure class="polaroid reveal" style="--rot:5deg;--d:.25s">
+          <span class="tape"></span>
+          <img src="photos/zcyreill-3.jpg" alt="Zcyreill Prince smiling in front of blue balloons" style="object-position:55% 42%">
+          <figcaption>our big kuya</figcaption>
+        </figure>
+      </div>
       <div class="story-text reveal right" style="--d:.15s">
-        <div class="eyebrow">Our little blessing</div>
-        <h2 class="title">Welcome aboard, little one</h2>
-        <p class="big">Two tiny teeth, the brightest eyes and a smile that lights up every room. That is our Alexzon.</p>
-        <p>Every day with Alexzon has been an adventure, through calm seas and stormy ones, and through all of it we have seen God's faithfulness. Now, with full hearts, we stand before Him and before you, our dearest family and friends, to dedicate Alexzon to the Lord.</p>
-        <p>We promise to raise our child in faith, in love and in joy. We would be honoured to have you beside us as we make that promise.</p>
+        <div class="eyebrow">Our little blessings</div>
+        <h2 class="title">Welcome aboard, our boys</h2>
+        <p class="big">Two brothers, two bright smiles and one big promise. This December, Alexzon and his Kuya Zcyreill will be dedicated to the Lord, together.</p>
+        <p>Every day with our boys has been an adventure, through calm seas and stormy ones, and through all of it we have seen God's faithfulness. Now, with full hearts, we stand before Him and before you, our dearest family and friends, to dedicate Alexzon and Zcyreill to the Lord.</p>
+        <p>We promise to raise them in faith, in love and in joy. We would be honoured to have you beside us as we make that promise.</p>
         <div class="sig" data-event="family"></div>
       </div>
     </div>
   </section>
 
-  <!-- ================= KUYA ZCYREILL'S BIRTHDAY ================= -->
+  <!-- ================= ALEXZON'S BIRTHDAY + GALLERY ================= -->
+  <section class="gallery" id="birthday">
+    <div class="wrap center">
+      <div class="reveal bday-head">
+        <div class="eyebrow">A double celebration</div>
+        <h2 class="title">Happy birthday, Alexzon!</h2>
+        <div class="bday-dates">
+          <div class="bday-tile"><small>His birthday</small><b>30</b><span>December</span></div>
+          <span class="bday-arrow" aria-hidden="true"><svg viewBox="0 0 44 24"><path d="M3 12h36M31 5l8 7-8 7"/></svg></span>
+          <div class="bday-tile now"><small>We celebrate</small><b>27</b><span>December</span></div>
+        </div>
+        <p class="gal-intro">Alexzon's birthday falls on December 30, but we're celebrating it early, on dedication day, with all of you. Here are a few of our favourite snapshots of the birthday boy. Tap a photo to see it bigger.</p>
+        <div class="party-row" data-icons="cake balloon gift hat popper" aria-hidden="true"></div>
+      </div>
+      <div class="gal-grid" id="galGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= MEET KUYA ZCYREILL ================= -->
   <section class="kuya" id="kuya">
     <div class="wrap">
       <div class="kuya-grid">
         <div class="story-text kuya-text reveal left">
-          <div class="eyebrow">A double celebration</div>
-          <h2 class="title">Happy birthday, Kuya!</h2>
+          <div class="eyebrow">Big brother</div>
+          <h2 class="title">Meet Kuya Zcyreill</h2>
           <div class="kuya-name">Zcyreill Prince <span>Latras</span></div>
-          <div class="party-row" data-icons="cake balloon gift hat popper" aria-hidden="true"></div>
-          <p class="big">On the very day little Alexzon is dedicated, his big brother celebrates his birthday.</p>
-          <p>Big brother, protector and Alexzon's first best friend. We thank God for the young man you are becoming, and we pray this new year of your life overflows with His wisdom, His joy and His favour.</p>
+          <div class="party-row" data-icons="star heart balloon heart star" aria-hidden="true"></div>
+          <p class="big">Big brother, protector and Alexzon's very first best friend. On this day, he will be dedicated to the Lord too.</p>
+          <p>We thank God for the young man Zcyreill is becoming. As he stands beside his little brother, we pray that he keeps growing in wisdom and stature, and in favour with God and people, and that his heart always stays close to the Lord.</p>
           <p>So when you greet the baby, don't forget to greet Kuya too!</p>
-          <div class="sig">Happy birthday, Zcyreill</div>
+          <div class="sig">God bless you, Zcyreill</div>
         </div>
         <div class="kuya-photo reveal" style="--d:.15s">
           <div class="kuya-glow" aria-hidden="true"></div>
-          <span class="kuya-badge" aria-hidden="true">Birthday<br>Boy</span>
+          <span class="kuya-badge" aria-hidden="true">Kuya</span>
           <button class="kuya-frame" data-k="0" aria-label="Open photo of Zcyreill">
             <span class="clip"><img src="photos/zcyreill-1.jpg" alt="Zcyreill Prince Latras seated on a wicker chair in golden light" loading="lazy" decoding="async"></span>
             <span class="kuya-cap">Kuya Zcyreill</span>
@@ -883,18 +1003,6 @@
       </div>
       <div class="kuya-thumbs" id="kuyaThumbs"></div>
       <p class="kuya-hint center reveal">Tap a photo to see it bigger.</p>
-    </div>
-  </section>
-
-  <!-- ================= GALLERY ================= -->
-  <section class="gallery" id="gallery">
-    <div class="wrap center">
-      <div class="reveal">
-        <div class="eyebrow">Little moments</div>
-        <h2 class="title">Growing in grace</h2>
-        <p class="gal-intro">A few of our favourite snapshots of Alexzon. Tap a photo to see it bigger.</p>
-      </div>
-      <div class="gal-grid" id="galGrid"></div>
     </div>
   </section>
 
@@ -943,6 +1051,7 @@
           <h3>Reception</h3>
           <p class="strong" data-event="reception"></p>
           <p data-event="receptionAddress"></p>
+          <p>With Alexzon's birthday celebration</p>
         </article>
         <article class="card reveal" style="--d:.36s">
           <div class="icon"><svg viewBox="0 0 24 24"><path d="M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3c-.5 1.5-2 2.5-4 2.5S8.5 4.5 8 3z"/></svg></div>
@@ -960,7 +1069,7 @@
       <div class="reveal">
         <div class="eyebrow">With love &amp; gratitude</div>
         <h2 class="title">Our beloved godparents</h2>
-        <p class="gp-intro"><span id="gpTotal">0</span> wonderful hearts who promised to pray for Alexzon, guide Alexzon and love Alexzon, always.</p>
+        <p class="gp-intro"><span id="gpTotal">0</span> wonderful hearts who promised to pray for, guide and love <span id="gpKid">Alexzon</span>, always.</p>
       </div>
 
       <div class="finder reveal blur" style="--d:.1s">
@@ -969,24 +1078,9 @@
       </div>
       <div class="finder-msg" id="finderMsg" aria-live="polite"></div>
 
-      <div class="gp-grid">
-        <div class="gp-card ninang reveal left">
-          <div class="gp-head">
-            <div class="script">Ninangs</div>
-            <div class="sub">Godmothers</div>
-            <span class="count" id="ninangCount"></span>
-          </div>
-          <ul class="gp-list" id="ninangList"></ul>
-        </div>
-        <div class="gp-card ninong reveal right" style="--d:.15s">
-          <div class="gp-head">
-            <div class="script">Ninongs</div>
-            <div class="sub">Godfathers</div>
-            <span class="count" id="ninongCount"></span>
-          </div>
-          <ul class="gp-list" id="ninongList"></ul>
-        </div>
-      </div>
+      <!-- tabs and lists are built from the name lists in the script below -->
+      <div class="gp-tabs reveal" id="gpTabs" role="tablist" aria-label="Whose godparents"></div>
+      <div id="gpPanels"></div>
     </div>
   </section>
 
@@ -995,11 +1089,11 @@
     <div class="wrap">
       <div class="reveal">
         <svg class="dove" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M32 54C10 40 6 28 10 20c4-8 16-9 22 0 6-9 18-8 22 0 4 8 0 20-22 34z"/><path pathLength="1" d="M32 24v16M26 30h12"/></svg>
-        <div class="eyebrow" style="margin-top:.8rem">A prayer for Alexzon</div>
+        <div class="eyebrow" style="margin-top:.8rem">A prayer for our boys</div>
       </div>
       <div class="prayer-box reveal zoom" style="--d:.1s">
         <span class="pb-bg"></span>
-        <p>Heavenly Father, thank You for the precious gift of Alexzon Jay. Guard every little step, fill every day with Your peace, and let this small heart grow to know You and love You. Bless the parents and godparents who promise today to guide, to pray for and to walk beside this child. May Your light shine on Alexzon always.</p>
+        <p>Heavenly Father, thank You for the precious gifts of Alexzon Jay and Zcyreill Prince. Guard every step they take, fill their days with Your peace, and let their hearts grow to know You and love You. Bless the parents and godparents who promise today to guide, to pray for and to walk beside these boys. May Your light shine on Alexzon and Zcyreill always.</p>
         <div class="amen">Amen</div>
       </div>
     </div>
@@ -1014,8 +1108,8 @@
       <p class="lead">Your presence and your prayers are the most precious gifts we could ask for. Please let us know you're coming<span data-event-suffix="rsvpBy"> by <b data-event="rsvpBy"></b></span>.</p>
       <p class="contact" data-event="rsvpContact"></p>
     </div>
+    <div class="ahoy" aria-hidden="true">Ship ahoy! See you there</div>
     <div class="sea" aria-hidden="true">
-      <div class="ahoy">Ship ahoy! See you there</div>
       <div class="boat">
         <svg viewBox="0 0 120 90">
           <path d="M60 6 L60 58 L22 58 Z" fill="#fff" stroke="#c9a582" stroke-width="2" stroke-linejoin="round"/>
@@ -1035,8 +1129,16 @@
 
 <footer>
   <span class="fam" data-event="family"></span>
-  Made with <span class="beat" aria-label="love">&#10084;</span> for the Dedication of Alexzon Jay M. Gallo<br>
-  and the birthday of his Kuya, Zcyreill Prince Latras
+  Made with <span class="beat" aria-label="love">&#10084;</span> for the Dedication of <span class="nw">Alexzon Jay M. Gallo</span>
+  and his Kuya, <span class="nw">Zcyreill Prince Latras</span>
+  <div class="credit">
+    <span class="credit-label">Invitation website made by</span>
+    <span class="credit-name">Louie Marisse Delideli</span>
+    <span class="credit-co">
+      <i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></i>
+      <span><b>JANRIS</b> &ndash; Tagum Affordable PC Builder</span>
+    </span>
+  </div>
 </footer>
 
 <script>
@@ -1054,9 +1156,10 @@
 
   /* "Ship ahoy" letters bob on the waves */
   const ah = $('.ahoy');
-  ah.innerHTML = [...ah.textContent].map((c, i) => '<span style="--i:' + i + '">' + (c === ' ' ? '&nbsp;' : c) + '</span>').join('');
+  ah.innerHTML = [...ah.textContent].map((c, i) => c === ' ' ? ' ' : '<span style="--i:' + i + '">' + c + '</span>').join('');
 
   /* ---------- names ---------- */
+  // Alexzon's godparents
   const NINANGS = [
     "Nesuninda Muldez","Noime Rivera","Kristine Rhea Batucan","Gina Ragadi","Cherry Ann Delideli",
     "Lordeliza Bernabe","Rizza Jean Ando","Regine Ando","Lordelette Bernabe","Marie Crish Peñaflorida",
@@ -1070,23 +1173,54 @@
     "Jong Alferez","Crisunte Oro","Janwin Eliseo","Jerome Peñaflorida","Ruben & Janet",
     "Ralph Nopal","Jon de Asis","Leoniel Batucan","Eric John Cancino","Keith Anderson Beltran","Roxanne Alferez"
   ];
+  // Kuya Zcyreill's godparents
+  const Z_NINANGS = [
+    "Elgrace","Nenia","Goldie","Amor Autom","Inday","Tata","Gina","Dorothy Alferez"
+  ];
+  const Z_NINONGS = [
+    "Paolo","Mark Angelo Brizo","Christopher Cadullo","Ricky Ando","Roxan Alferez"
+  ];
+  const KIDS = [
+    {key: 'alexzon',  name: 'Alexzon',  tab: 'Alexzon',  photo: 'Alexzon.jpg', pos: '50% 30%', ninangs: NINANGS,   ninongs: NINONGS},
+    {key: 'zcyreill', name: 'Zcyreill', tab: 'Zcyreill', photo: 'photos/zcyreill-3.jpg', pos: '57% 40%', ninangs: Z_NINANGS, ninongs: Z_NINONGS}
+  ];
 
   const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>';
-  const fill = (el, names, role) => {
+  const fill = (el, names, role, kid) => {
     names.forEach((n, i) => {
       const li = document.createElement('li');
       li.style.setProperty('--i', i);
       li.dataset.role = role;
       li.dataset.name = n;
+      li.dataset.kid = kid;
       li.innerHTML = star + '<span></span>';
       li.lastChild.textContent = n;
       el.appendChild(li);
     });
   };
-  fill($('#ninangList'), NINANGS, 'Ninang');
-  fill($('#ninongList'), NINONGS, 'Ninong');
-  $('#ninangCount').textContent = NINANGS.length + ' Ninangs';
-  $('#ninongCount').textContent = NINONGS.length + ' Ninongs';
+  const card = (type, label, sub, d) =>
+    '<div class="gp-card ' + type + ' reveal ' + (type === 'ninang' ? 'left' : 'right') + '" style="--d:' + d + 's">'
+    + '<div class="gp-head"><div class="script">' + label + '</div><div class="sub">' + sub + '</div><span class="count"></span></div>'
+    + '<ul class="gp-list"></ul></div>';
+  KIDS.forEach((k, idx) => {
+    const n = k.ninangs.length + k.ninongs.length;
+    $('#gpTabs').insertAdjacentHTML('beforeend',
+      '<button class="gp-tab" role="tab" id="tab-' + k.key + '" aria-controls="gp-' + k.key + '" aria-selected="' + (idx === 0) + '" data-kid="' + k.key + '">'
+      + '<img src="' + k.photo + '" alt="" style="object-position:' + k.pos + '"><span><b>' + k.tab + '</b><small>' + n + ' godparents</small></span></button>');
+    const panel = document.createElement('div');
+    panel.className = 'gp-panel';
+    panel.id = 'gp-' + k.key;
+    panel.dataset.kid = k.key;
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', 'tab-' + k.key);
+    panel.hidden = idx !== 0;
+    panel.innerHTML = '<div class="gp-grid">' + card('ninang', 'Ninangs', 'Godmothers', 0) + card('ninong', 'Ninongs', 'Godfathers', .15) + '</div>';
+    fill($('.ninang .gp-list', panel), k.ninangs, 'Ninang', k.key);
+    fill($('.ninong .gp-list', panel), k.ninongs, 'Ninong', k.key);
+    $('.ninang .count', panel).textContent = k.ninangs.length + ' Ninangs';
+    $('.ninong .count', panel).textContent = k.ninongs.length + ' Ninongs';
+    $('#gpPanels').appendChild(panel);
+  });
 
   /* ---------- photo gallery ---------- */
   const PHOTOS = [
@@ -1133,16 +1267,18 @@
   }
 
   /* ---------- hero name letters ---------- */
-  const fn = $('#firstName');
   const STOPS = [[94, 70, 52], [154, 118, 86], [94, 168, 212]];
-  const chars = [...fn.textContent];
   const tint = p => {
     const seg = p < .5 ? 0 : 1, q = p < .5 ? p * 2 : (p - .5) * 2;
     const a = STOPS[seg], b = STOPS[seg + 1];
     return 'rgb(' + a.map((v, k) => Math.round(v + (b[k] - v) * q)).join(',') + ')';
   };
-  fn.innerHTML = chars.map((ch, i) =>
-    '<span style="--i:' + i + ';color:' + tint(i / (chars.length - 1)) + '">' + (ch === ' ' ? '&nbsp;' : ch) + '</span>').join('');
+  $$('.name .first').forEach(fn => {
+    const chars = [...fn.textContent.trim()], start = +fn.dataset.start || 0;
+    fn.setAttribute('aria-label', fn.textContent.trim());
+    fn.innerHTML = chars.map((ch, i) =>
+      '<span aria-hidden="true" style="--i:' + (start + i) + ';color:' + tint(i / (chars.length - 1)) + '">' + (ch === ' ' ? '&nbsp;' : ch) + '</span>').join('');
+  });
 
   /* ---------- countdown ---------- */
   // Times are Philippine time (UTC+8), so the countdown is right wherever a guest opens the page.
@@ -1187,10 +1323,10 @@
     const loc = [EVENT.venue, EVENT.address].filter(Boolean).join(', ');
     const dates = allDay ? EVENT.date.replace(/-/g, '') + '/' + dayAfter(EVENT.date) : f(target) + '/' + f(end);
     $('#addCal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
-      + '&text=' + encodeURIComponent('Dedication of Alexzon Jay M. Gallo')
+      + '&text=' + encodeURIComponent('Dedication of Alexzon & Zcyreill')
       + '&dates=' + dates
       + '&location=' + encodeURIComponent(loc)
-      + '&details=' + encodeURIComponent('With grateful hearts we invite you to the child dedication of Alexzon Jay M. Gallo.');
+      + '&details=' + encodeURIComponent('With grateful hearts we invite you to the child dedication of Alexzon Jay M. Gallo and Zcyreill Prince Latras, with Alexzon\'s birthday celebration.');
   }
 
   /* ---------- scroll reveal ---------- */
@@ -1199,8 +1335,8 @@
       if (!e.isIntersecting) return;
       const el = e.target;
       el.classList.add('in');
-      if (el.id === 'gpTotalWrap') countUp();
-      if (el.classList.contains('kuya-text')) confetti(40);
+      if (el.id === 'gpTotalWrap') countTo(kidTotal(activeKid));
+      if (el.classList.contains('bday-head')) confetti(40);
       // once revealed, drop the stagger delay so hover/tilt respond instantly
       setTimeout(() => el.style.setProperty('--d', '0s'), 1600);
       io.unobserve(el);
@@ -1208,33 +1344,77 @@
   }, {threshold: .08, rootMargin: '0px 0px -40px 0px'});
   $$('.reveal').forEach(el => io.observe(el));
 
-  /* count-up for godparent total */
-  const total = NINANGS.length + NINONGS.length;
-  let counted = false;
-  const countUp = () => {
-    if (counted) return; counted = true;
-    const el = $('#gpTotal'); const t0 = performance.now(); const dur = reduce ? 1 : 1600;
-    const step = t => { const p = Math.min(1, (t - t0) / dur); el.textContent = Math.round(total * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
+  /* count-up for the godparent total of the child being shown */
+  const kidOf = key => KIDS.find(k => k.key === key);
+  const kidTotal = key => { const k = kidOf(key); return k.ninangs.length + k.ninongs.length; };
+  let activeKid = KIDS[0].key, shown = 0, countRaf = 0;
+  const countTo = goal => {
+    cancelAnimationFrame(countRaf);
+    const el = $('#gpTotal'), from = shown, t0 = performance.now(), dur = reduce ? 1 : 1400;
+    const step = t => {
+      const p = Math.min(1, (t - t0) / dur);
+      shown = Math.round(from + (goal - from) * (1 - Math.pow(1 - p, 3)));
+      el.textContent = shown;
+      if (p < 1) countRaf = requestAnimationFrame(step);
+    };
+    countRaf = requestAnimationFrame(step);
   };
   $('#gpTotal').closest('.reveal').id = 'gpTotalWrap';
 
-  /* ---------- name finder ---------- */
+  /* switch between Alexzon's and Zcyreill's godparents */
+  const tabs = $$('.gp-tab');
+  function showKid(key, focus) {
+    if (key === activeKid) return;
+    activeKid = key;
+    tabs.forEach(t => {
+      const on = t.dataset.kid === key;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      if (on && focus) t.focus();
+    });
+    $$('.gp-panel').forEach(p => { p.hidden = p.dataset.kid !== key; });
+    $('#gpKid').textContent = kidOf(key).name;
+    if ($('#gpTotalWrap').classList.contains('in')) countTo(kidTotal(key));
+  }
+  tabs.forEach((t, i) => {
+    t.tabIndex = i === 0 ? 0 : -1;
+    t.addEventListener('click', () => showKid(t.dataset.kid));
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      e.preventDefault();
+      showKid(tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length].dataset.kid, true);
+    });
+  });
+
+  /* ---------- name finder (searches both children's lists) ---------- */
   const finder = $('#finder'), msg = $('#finderMsg');
   const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
   finder.addEventListener('input', () => {
     const q = norm(finder.value);
     const items = $$('.gp-list li');
-    if (!q) { items.forEach(li => li.classList.remove('match', 'dim')); msg.textContent = ''; return; }
+    if (!q) {
+      items.forEach(li => li.classList.remove('match', 'dim'));
+      tabs.forEach(t => t.classList.remove('hit'));
+      msg.textContent = ''; return;
+    }
     const hits = [];
     items.forEach(li => {
       const ok = norm(li.dataset.name).includes(q);
       li.classList.toggle('match', ok); li.classList.toggle('dim', !ok);
       if (ok) hits.push(li);
     });
-    if (hits.length === 1) {
-      const li = hits[0];
-      msg.textContent = 'There you are, ' + li.dataset.role + ' ' + li.dataset.name + '! Thank you for saying yes.';
+    const kidsHit = [...new Set(hits.map(li => li.dataset.kid))];
+    tabs.forEach(t => t.classList.toggle('hit', kidsHit.includes(t.dataset.kid)));
+    // if the name is only on the other child's list, show that list
+    if (kidsHit.length && !kidsHit.includes(activeKid)) showKid(kidsHit[0]);
+    // one match on each child's list, same role: treat it as one person who is godparent to both
+    const both = hits.length === 2 && kidsHit.length === 2 && hits[0].dataset.role === hits[1].dataset.role;
+    if (hits.length === 1 || both) {
+      const li = hits.find(h => h.dataset.kid === activeKid);
+      const full = hits.map(h => h.dataset.name).sort((a, b) => b.length - a.length)[0];
+      msg.textContent = both
+        ? 'There you are, ' + li.dataset.role + ' ' + full + '! Godparent to both Alexzon and Zcyreill. Thank you for saying yes.'
+        : 'There you are, ' + li.dataset.role + ' ' + li.dataset.name + ', ' + kidOf(li.dataset.kid).name + '\'s godparent! Thank you for saying yes.';
       const r = li.getBoundingClientRect();
       if (r.top < 0 || r.bottom > innerHeight) {
         // on phones the list is below the keyboard: bring the name into view, then celebrate
@@ -1618,8 +1798,8 @@
   const PARTY = {
     '.verse':      [['star', 6, 14], ['balloon', 90, 10], ['heart', 9, 74], ['gift', 87, 72]],
     '#story':      [['balloon', 4, 8], ['hat', 93, 14], ['star', 92, 86]],
-    '#kuya':       [['cake', 5, 8], ['popper', 92, 6], ['balloon', 3, 88], ['hat', 94, 84]],
-    '#gallery':    [['star', 5, 6], ['heart', 93, 9], ['balloon', 3, 92], ['gift', 94, 90]],
+    '#birthday':   [['cake', 5, 6], ['popper', 93, 9], ['balloon', 3, 92], ['hat', 94, 90]],
+    '#kuya':       [['star', 5, 8], ['heart', 92, 6], ['balloon', 3, 88], ['star', 94, 84]],
     '#details':    [['gift', 5, 10], ['balloon', 92, 6], ['cake', 4, 88], ['popper', 93, 90]],
     '#godparents': [['heart', 4, 6], ['star', 93, 4], ['balloon', 3, 52], ['gift', 94, 48], ['hat', 5, 94], ['heart', 92, 96]],
     '.prayer':     [['star', 7, 20], ['heart', 90, 26], ['star', 88, 80]],

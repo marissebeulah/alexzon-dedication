@@ -562,6 +562,62 @@
   .lb-count{position:absolute;bottom:calc(1.3rem + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
     color:#fff;font-size:.85rem;font-weight:600;letter-spacing:.2em}
 
+  /* =====================================================
+     KUYA ZCYREILL'S BIRTHDAY
+     ===================================================== */
+  .kuya-chip{margin-top:1rem;display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1.15rem .5rem .6rem;border-radius:99px;
+    background:linear-gradient(120deg,rgba(255,255,255,.85),rgba(241,230,216,.85));border:1px dashed rgba(201,165,130,.8);
+    font-family:var(--serif);font-size:1.05rem;font-style:italic;color:var(--cocoa);text-decoration:none;
+    box-shadow:0 10px 24px -16px rgba(94,70,52,.5);transition:transform .3s var(--ease)}
+  .kuya-chip b{font-weight:600;font-style:normal;color:var(--sky-deep)}
+  .kuya-chip i{width:30px;height:30px;flex:none;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--brown);
+    box-shadow:0 0 0 1px rgba(201,165,130,.4)}
+  .kuya-chip svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .kuya-chip svg .flame{fill:#f2b25c;stroke:none;transform-box:fill-box;transform-origin:50% 100%;animation:flicker .9s ease-in-out infinite alternate}
+  @keyframes flicker{from{transform:scale(1,1) rotate(-4deg)}to{transform:scale(.8,1.15) rotate(4deg)}}
+  @media (hover:hover){.kuya-chip:hover{transform:translateY(-2px)}}
+
+  .kuya{background:linear-gradient(180deg,var(--cream) 0%,#fff7ec 50%,var(--cream) 100%);overflow:hidden}
+  .kuya-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+  .kuya-name{margin-top:.6rem;font-family:var(--serif);font-weight:600;font-size:clamp(1.05rem,2.4vw,1.35rem);letter-spacing:.32em;
+    text-transform:uppercase;color:var(--cocoa);line-height:1.5}
+  .kuya-name span{color:var(--sky-deep)}
+  .kuya .party-row{justify-content:flex-start}
+  .kuya-photo{position:relative;width:100%;max-width:400px;margin:0 auto}
+  .kuya-glow{position:absolute;inset:-14%;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,rgba(242,178,92,.35) 0%,rgba(169,216,242,.3) 40%,rgba(255,255,255,0) 70%);animation:pulse 6s ease-in-out infinite}
+  .kuya-frame{position:relative;display:block;width:100%;padding:12px;border:0;border-radius:30px;background:#fff;cursor:zoom-in;
+    font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;
+    box-shadow:0 40px 80px -36px rgba(94,70,52,.65),0 0 0 1px rgba(201,165,130,.4)}
+  .kuya-frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:45% 40%;border-radius:20px;transition:transform 1.2s var(--ease)}
+  .kuya-frame .clip{display:block;overflow:hidden;border-radius:20px}
+  .kuya-frame:focus-visible,.kuya-thumb:focus-visible{outline:3px dashed var(--sky-deep);outline-offset:4px}
+  .kuya-photo.reveal{transform:translateY(40px) rotate(8deg) scale(.94);transition:opacity .9s var(--ease),transform 1.4s cubic-bezier(.34,1.56,.64,1)}
+  .kuya-photo.reveal.in{transform:rotate(2.5deg)}
+  @media (hover:hover){
+    .kuya-photo.reveal.in:hover{transform:rotate(0) scale(1.02);transition:transform .6s var(--ease)}
+    .kuya-frame:hover img,.kuya-thumb:hover img{transform:scale(1.06)}
+  }
+  .kuya-badge{position:absolute;top:-26px;left:-22px;z-index:2;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;text-align:center;
+    background:radial-gradient(circle at 35% 30%,#a6dcf6,#5ea8d4 58%,#3e82b0);color:#fff;font-family:var(--script);font-size:1.45rem;line-height:.95;
+    box-shadow:0 10px 22px -6px rgba(62,130,176,.6),inset 0 -4px 8px rgba(0,0,0,.15),inset 0 3px 6px rgba(255,255,255,.5);
+    transform:rotate(-12deg);animation:badgeBob 3.2s ease-in-out infinite}
+  .kuya-badge::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.6)}
+  @keyframes badgeBob{50%{transform:rotate(-4deg) translateY(-6px)}}
+  .kuya-cap{position:absolute;left:12px;right:12px;bottom:12px;padding:3rem 1rem .9rem;border-radius:0 0 20px 20px;text-align:center;pointer-events:none;
+    background:linear-gradient(transparent,rgba(46,34,25,.55));color:#fff;font-family:var(--script);font-size:2rem;line-height:1;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+
+  .kuya-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.3rem;margin-top:3.4rem}
+  .kuya-thumb{position:relative;aspect-ratio:3/4;padding:6px;border:0;border-radius:18px;background:#fff;cursor:zoom-in;overflow:hidden;
+    font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;
+    box-shadow:0 22px 44px -26px rgba(94,70,52,.55),0 0 0 1px rgba(201,165,130,.25)}
+  .kuya-thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:13px;transition:transform 1.2s var(--ease)}
+  .kuya-thumb .gal-cap{left:6px;right:6px;bottom:6px;padding:1.8rem .8rem .55rem;font-size:1.4rem;border-radius:0 0 13px 13px}
+  .kuya-thumb.reveal{transform:translateY(40px) rotate(var(--r,0deg)) scale(.9)}
+  .kuya-thumb.reveal.in{transform:rotate(var(--r,0deg))}
+  @media (hover:hover){.kuya-thumb.reveal.in:hover{transform:translateY(-6px) rotate(0) scale(1.03);transition:transform .5s var(--ease)}}
+  .kuya-hint{margin-top:1.4rem;font-family:var(--serif);font-style:italic;color:var(--brown);font-size:1.05rem}
+
   /* ---------- responsive ---------- */
   /* laptops with short screens: shrink the photo so the date stays above the fold */
   @media (min-width:601px) and (max-height:900px){
@@ -570,9 +626,12 @@
     .date-pill{margin-top:1.1rem}
   }
   @media (max-width:820px){
-    .story-grid,.gp-grid{grid-template-columns:1fr}
+    .story-grid,.gp-grid,.kuya-grid{grid-template-columns:1fr}
     .polaroid{max-width:300px}
     .story-text{text-align:center}
+    .kuya .party-row{justify-content:center}
+    .kuya-photo{max-width:320px;order:-1}
+    .kuya-thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media (max-width:600px){
     section{padding:4.2rem 1.1rem}
@@ -591,6 +650,10 @@
     .gal-item img{border-radius:11px}
     .gal-cap{left:6px;right:6px;bottom:6px;padding:1.8rem .75rem .55rem;font-size:1.35rem;border-radius:0 0 11px 11px}
     .gal-intro{font-size:1.08rem}
+    .kuya-thumbs{gap:.8rem;margin-top:2.4rem}
+    .kuya-thumb .gal-cap{font-size:1.2rem;padding:1.5rem .6rem .45rem}
+    .kuya-badge{width:80px;height:80px;font-size:1.2rem;top:-18px;left:-10px}
+    .kuya-chip{font-size:.95rem}
     #lightbox{padding:4.2rem .7rem 5.6rem}
     .lb-fig img{max-width:94vw;border-width:5px;max-height:calc(100vh - 12rem);max-height:calc(100svh - 12rem)}
     .lb-fig figcaption{font-size:1.75rem}
@@ -760,6 +823,10 @@
         <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
         <span data-event="dateText"></span><span class="pill-time" data-event="timeShort"></span>
       </div>
+      <a class="kuya-chip fade-up" style="--d:2.15s" href="#kuya">
+        <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21h16M5 21v-7h14v7M5 16.5c2 1.3 3.5 1.3 5 0s3-1.3 4.5 0 3 1.3 4.5 0"/><path d="M12 14v-3.5"/><path class="flame" d="M12 9.5c-1.3-1.1-1.3-2.6 0-4.5 1.3 1.9 1.3 3.4 0 4.5z"/></svg></i>
+        <span>Also celebrating <b>Kuya Zcyreill's</b> birthday!</span>
+      </a>
       <a class="scroll-cue fade-up" style="--d:2.4s" href="#verse" aria-label="Scroll down"><i></i>Scroll</a>
     </div>
   </section>
@@ -788,6 +855,34 @@
         <p>We promise to raise our child in faith, in love and in joy. We would be honoured to have you beside us as we make that promise.</p>
         <div class="sig" data-event="family"></div>
       </div>
+    </div>
+  </section>
+
+  <!-- ================= KUYA ZCYREILL'S BIRTHDAY ================= -->
+  <section class="kuya" id="kuya">
+    <div class="wrap">
+      <div class="kuya-grid">
+        <div class="story-text kuya-text reveal left">
+          <div class="eyebrow">A double celebration</div>
+          <h2 class="title">Happy birthday, Kuya!</h2>
+          <div class="kuya-name">Zcyreill Prince <span>Latras</span></div>
+          <div class="party-row" data-icons="cake balloon gift hat popper" aria-hidden="true"></div>
+          <p class="big">On the very day little Alexzon is dedicated, his big brother celebrates his birthday.</p>
+          <p>Big brother, protector and Alexzon's first best friend. We thank God for the young man you are becoming, and we pray this new year of your life overflows with His wisdom, His joy and His favour.</p>
+          <p>So when you greet the baby, don't forget to greet Kuya too!</p>
+          <div class="sig">Happy birthday, Zcyreill</div>
+        </div>
+        <div class="kuya-photo reveal" style="--d:.15s">
+          <div class="kuya-glow" aria-hidden="true"></div>
+          <span class="kuya-badge" aria-hidden="true">Birthday<br>Boy</span>
+          <button class="kuya-frame" data-k="0" aria-label="Open photo of Zcyreill">
+            <span class="clip"><img src="photos/zcyreill-1.jpg" alt="Zcyreill Prince Latras seated on a wicker chair in golden light" loading="lazy" decoding="async"></span>
+            <span class="kuya-cap">Kuya Zcyreill</span>
+          </button>
+        </div>
+      </div>
+      <div class="kuya-thumbs" id="kuyaThumbs"></div>
+      <p class="kuya-hint center reveal">Tap a photo to see it bigger.</p>
     </div>
   </section>
 
@@ -940,7 +1035,8 @@
 
 <footer>
   <span class="fam" data-event="family"></span>
-  Made with <span class="beat" aria-label="love">&#10084;</span> for the Dedication of Alexzon Jay M. Gallo
+  Made with <span class="beat" aria-label="love">&#10084;</span> for the Dedication of Alexzon Jay M. Gallo<br>
+  and the birthday of his Kuya, Zcyreill Prince Latras
 </footer>
 
 <script>
@@ -961,8 +1057,19 @@
   ah.innerHTML = [...ah.textContent].map((c, i) => '<span style="--i:' + i + '">' + (c === ' ' ? '&nbsp;' : c) + '</span>').join('');
 
   /* ---------- names ---------- */
-  const NINANGS = ["Nesuninda Muldez","Noime","Rhea","Gina Ragadi","Cherry Ann","Lordie","Esay","Regine","Letlet","Maria","Elle","Arvie","Enen","Aya","Alnea","Leslie","Ally Orcollo","Gaygay","Tianson","Nenia","Goldie","Amor","Inday","Tata","Joy","Michel","Alona","B-jean","Den-den","Geraldine Montante"];
-  const NINONGS = ["John Rey","John Miguel","Maris","Chris","Dave Mateo","Jong","Bon2x","Janwin","Jerome","Ruben","Jun Asis","Oniel","Eric Cansino","Keith","Popoy"];
+  const NINANGS = [
+    "Nesuninda Muldez","Noime Revera","Kristine Rhea Batucan","Gina Ragadi","Cherry Ann Delideli",
+    "Lordeliza Bernabe","Rizza Jean Ando","Regine Ando","Lordelete Bernabe","Marie Crish Peñaflorida",
+    "Janel Tribaco","Arvie Santos","Lynee Santor","Hara Delideli","Alnea Raeven Cardente",
+    "Leslie Ann Mansilagan","Ally Orcollo","Dorothy Alferez","Ara Tianson","Geraldine G. Montante",
+    "Nenia Cardente","Goldeliza Bernabe","Daisy Amor Autom","Melody Mateo","Tata Maghuyop",
+    "Joy Gonzales","Michelle Maguncia","Janette Mae Martin","Aluna Berido","B-jean","Den-den"
+  ];
+  const NINONGS = [
+    "John Rey Ando","John Miguel","Louie Marisse Delideli","Chris Cadullo","Dave Mateo",
+    "Jong Alferez","Cresunte Oro","Janwin Eliseo","Jerome Peña","Ruben & Janet",
+    "Ralph Nopal","Jon de Asis","Leoniel Batucan","Erric John Cansino","Keith Anderson Beltran","Roxan Alferez"
+  ];
 
   const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>';
   const fill = (el, names, role) => {
@@ -993,6 +1100,20 @@
   $('#galGrid').innerHTML = PHOTOS.map(([src, cap], i) =>
     '<button class="gal-item reveal" data-i="' + i + '" style="--d:' + (i * .12).toFixed(2) + 's;--r:' + TILT[i] + 'deg" aria-label="Open photo: ' + cap + '">'
     + '<img src="' + src + '" alt="Alexzon: ' + cap + '" loading="lazy" decoding="async">'
+    + '<span class="gal-cap">' + cap + '</span></button>').join('');
+
+  /* ---------- Kuya Zcyreill's photos (first one is the featured photo) ---------- */
+  const KUYA = [
+    ['photos/zcyreill-1.jpg', 'Golden hour'],
+    ['photos/zcyreill-2.jpg', 'Thumbs up'],
+    ['photos/zcyreill-3.jpg', 'All smiles'],
+    ['photos/zcyreill-4.jpg', 'Dressed sharp'],
+    ['photos/zcyreill-5.jpg', 'School days']
+  ];
+  const KTILT = [-2, 1.5, -1.4, 2];
+  $('#kuyaThumbs').innerHTML = KUYA.slice(1).map(([src, cap], i) =>
+    '<button class="kuya-thumb reveal" data-k="' + (i + 1) + '" style="--d:' + (i * .12).toFixed(2) + 's;--r:' + KTILT[i] + 'deg" aria-label="Open photo: ' + cap + '">'
+    + '<img src="' + src + '" alt="Zcyreill: ' + cap + '" loading="lazy" decoding="async">'
     + '<span class="gal-cap">' + cap + '</span></button>').join('');
 
   /* ---------- event details ---------- */
@@ -1079,6 +1200,7 @@
       const el = e.target;
       el.classList.add('in');
       if (el.id === 'gpTotalWrap') countUp();
+      if (el.classList.contains('kuya-text')) confetti(40);
       // once revealed, drop the stagger delay so hover/tilt respond instantly
       setTimeout(() => el.style.setProperty('--d', '0s'), 1600);
       io.unobserve(el);
@@ -1099,7 +1221,7 @@
 
   /* ---------- name finder ---------- */
   const finder = $('#finder'), msg = $('#finderMsg');
-  const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
   finder.addEventListener('input', () => {
     const q = norm(finder.value);
     const items = $$('.gp-list li');
@@ -1496,6 +1618,7 @@
   const PARTY = {
     '.verse':      [['star', 6, 14], ['balloon', 90, 10], ['heart', 9, 74], ['gift', 87, 72]],
     '#story':      [['balloon', 4, 8], ['hat', 93, 14], ['star', 92, 86]],
+    '#kuya':       [['cake', 5, 8], ['popper', 92, 6], ['balloon', 3, 88], ['hat', 94, 84]],
     '#gallery':    [['star', 5, 6], ['heart', 93, 9], ['balloon', 3, 92], ['gift', 94, 90]],
     '#details':    [['gift', 5, 10], ['balloon', 92, 6], ['cake', 4, 88], ['popper', 93, 90]],
     '#godparents': [['heart', 4, 6], ['star', 93, 4], ['balloon', 3, 52], ['gift', 94, 48], ['hat', 5, 94], ['heart', 92, 96]],
@@ -1515,21 +1638,22 @@
 
   /* ---------- photo viewer (lightbox) ---------- */
   const lb = $('#lightbox'), lbImg = $('#lbImg'), lbCap = $('#lbCap'), lbCount = $('#lbCount');
-  let lbI = 0, lastFocus = null;
+  let lbI = 0, lastFocus = null, lbSet = PHOTOS, lbWho = 'Alexzon';
   function showPhoto(i) {
-    lbI = (i + PHOTOS.length) % PHOTOS.length;
-    const [src, cap] = PHOTOS[lbI];
+    lbI = (i + lbSet.length) % lbSet.length;
+    const [src, cap] = lbSet[lbI];
     lbImg.classList.remove('ready');
     lbCap.textContent = cap;
-    lbCount.textContent = (lbI + 1) + ' / ' + PHOTOS.length;
+    lbCount.textContent = (lbI + 1) + ' / ' + lbSet.length;
     const pre = new Image();
     pre.onload = pre.onerror = () => {
-      lbImg.src = src; lbImg.alt = 'Alexzon: ' + cap;
+      lbImg.src = src; lbImg.alt = lbWho + ': ' + cap;
       requestAnimationFrame(() => lbImg.classList.add('ready'));
     };
     pre.src = src;
   }
-  function openLB(i) {
+  function openLB(i, set = PHOTOS, who = 'Alexzon') {
+    lbSet = set; lbWho = who;
     lastFocus = document.activeElement;
     lb.hidden = false;
     document.documentElement.style.overflow = 'hidden';
@@ -1544,6 +1668,7 @@
     if (lastFocus) lastFocus.focus({preventScroll: true});
   }
   $('#galGrid').addEventListener('click', e => { const b = e.target.closest('.gal-item'); if (b) openLB(+b.dataset.i); });
+  $('#kuya').addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) openLB(+b.dataset.k, KUYA, 'Zcyreill'); });
   $('.lb-close').addEventListener('click', closeLB);
   $('.lb-prev').addEventListener('click', e => { e.stopPropagation(); showPhoto(lbI - 1); });
   $('.lb-next').addEventListener('click', e => { e.stopPropagation(); showPhoto(lbI + 1); });
